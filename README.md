@@ -3,7 +3,7 @@
 A premium virtual Tic Tac Toe game with VIP access functionality and admin management.
 
 ![Tic Tac Toe VIP Edition](https://img.shields.io/badge/Version-1.0.0-blue)
-![License](https://img.shields.io/badge/License-MIT%20with%20Restrictions-orange)
+![License](https://img.shields.io/badge/License%20with%20Restrictions-orange)
 
 ## Features
 
